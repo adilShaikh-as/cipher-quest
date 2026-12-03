@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (NEVER upload secrets to GitHub)
+.env
+client/.env
+server/.env
+
+# Build outputs
+client/dist/
+
+# Logs and OS files
+*.log
+.DS_Store
